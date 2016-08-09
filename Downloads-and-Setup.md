@@ -1,6 +1,6 @@
 # Downloads and Setup
 
-## Required Downloads
+## Required Downloads and Items
 
 ## Optional Downloads (all of these are attached to the posts)
 
