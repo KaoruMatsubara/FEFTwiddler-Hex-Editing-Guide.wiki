@@ -6,13 +6,13 @@
 * The latest release of [FEFTwiddler](https://github.com/Soaprman/FEFTwiddler/releases)
 * The latest release of [JKSM](https://github.com/J-D-K/JKSM/releases) (.cia for CFW users or .3dsx for Homebrew users)
 * A Windows PC or a Mac that can emulate Windows
-* The Characters and Class ID List PDF that’s attached to the first post of [this thread](https://gbatemp.net/threads/fe-fates-save-hex-editing-guide.423305/)
+* The Characters and Class ID List PDF that’s attached to the first post of [this thread](https://gbatemp.net/threads/fe-fates-save-hex-editing-guide.423305/) (by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp)
 * System requirements: .NET Framework 4.5.2 or higher
 
 ## Optional Downloads
 These files are NOT required in order to hex edit a character. I just thought I would include them so that people can use them in their games. All of these are attached to the posts. You can use FEFTwiddler's Import Unit button to import these units after downloading and extracting the zip files. <br>
-* [Izana and Yukimura](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6491155) for the Revelation route  provided by [KunoichiZ](https://gbatemp.net/members/kunoichiz.299089/) (myself)on GBAtemp<br>
-* [All of the Bosses](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-92#post-6547603) that can be captured provided by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp<br>
+* [Izana and Yukimura](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6491155) for the Revelation route  provided by [KunoichiZ](https://gbatemp.net/members/kunoichiz.299089/) (myself)on GBAtemp
+* [All of the Bosses](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-92#post-6547603) that can be captured provided by Omegablu<br>
 * The [amiibo characters](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6495428) (Marth, Ike, Robin, Lucina) provided by KunoichiZ<br>
 
 ## Getting Your Save File
