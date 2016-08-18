@@ -11,7 +11,7 @@
 
 ## Optional Downloads
 These files are NOT required in order to hex edit a character. I just thought I would include them so that people can use them in their games. All of these are attached to the posts. You can use FEFTwiddler's Import Unit button to import these units after downloading and extracting the zip files. <br>
-* [Izana and Yukimura](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6491155) for the Revelation route  provided by [KunoichiZ](https://gbatemp.net/members/kunoichiz.299089/) (myself)on GBAtemp
+* [Izana and Yukimura](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6491155) for the Revelation route  provided by [KunoichiZ](https://gbatemp.net/members/kunoichiz.299089/) (myself) on GBAtemp
 * [All of the Bosses](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-92#post-6547603) that can be captured provided by Omegablu<br>
 * The [amiibo characters](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6495428) (Marth, Ike, Robin, Lucina) provided by KunoichiZ<br>
 
