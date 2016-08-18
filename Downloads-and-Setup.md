@@ -6,7 +6,7 @@
 * The latest release of [FEFTwiddler](https://github.com/Soaprman/FEFTwiddler/releases)
 * The latest release of [JKSM](https://github.com/J-D-K/JKSM/releases) (.cia for CFW users or .3dsx for Homebrew users)
 * A Windows PC or a Mac that can emulate Windows
-* The updated Characters and Class ID List .xlsx (open with Microsoft Excel) provided by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp
+* The updated [Characters and Class ID List .xlsx](https://doc-10-68-docs.googleusercontent.com/docs/securesc/akplvttuodimlc8oqpeeoira0r4hn6se/c57smd886tjf0nanppk40rar6l4lble4/1471507200000/10467081241262916494/15139202391943871828/0B1G4kJdCJB5cbGRJM09oc3VOdkk?e=download) (open with Microsoft Excel) provided by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp
 * System requirements: .NET Framework 4.5.2 or higher
 
 ## Optional Downloads
