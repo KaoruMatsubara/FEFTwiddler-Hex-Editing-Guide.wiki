@@ -6,7 +6,7 @@
 * The latest release of [FEFTwiddler](https://github.com/Soaprman/FEFTwiddler/releases)
 * The latest release of [JKSM](https://github.com/J-D-K/JKSM/releases) (.cia for CFW users or .3dsx for Homebrew users)
 * A Windows PC or a Mac that can emulate Windows
-* The Characters and Class ID List PDF that’s attached to the first post of [this thread](https://gbatemp.net/threads/fe-fates-save-hex-editing-guide.423305/) (by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp)
+* The updated Characters and Class ID List PDF provided by [Omegablu](https://gbatemp.net/members/omegablu.385598/) on GBAtemp
 * System requirements: .NET Framework 4.5.2 or higher
 
 ## Optional Downloads
