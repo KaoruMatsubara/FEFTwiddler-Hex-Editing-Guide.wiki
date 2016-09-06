@@ -14,6 +14,8 @@ These files are NOT required in order to hex edit a character. I just thought I 
 * [Izana and Yukimura](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6491155) for the Revelation route  provided by [KunoichiZ](https://gbatemp.net/members/kunoichiz.299089/) (myself) on GBAtemp
 * [All of the Bosses](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-92#post-6547603) that can be captured provided by Omegablu<br>
 * The [amiibo characters](https://gbatemp.net/threads/feftwiddler-fire-emblem-fates-save-editor.422439/page-81#post-6495428) (Marth, Ike, Robin, Lucina) provided by KunoichiZ<br>
+* The [characters](https://mega.nz/#!hspxjTyQ!yJ4Za2LdKb2rCCyorwP-02W4Xr2ozQvlsM2gpqM_V9A) from [Omegablu's Custom Playable Bosses Custom DLC](https://gbatemp.net/threads/release-fe-fates-playable-bosses-dlc-collection.428600/) collection
+* The [characters](https://mega.nz/#!05AXXKpB!lYEwxfqNTjMIcznxhHNIeNE0R_qbDgLDFzNWdeIEEcE) from [DeathChaos25's Custom Playable Characters Custom DLC](https://gbatemp.net/threads/fe-fates-usa-custom-playable-characters-dlc.422272/) set
 
 ## Getting Your Save File
 1. Download the starter kit linked above and move the 3ds folder and the boot.3dsx from the starter folder to the root of your SD card.<br>
